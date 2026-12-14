@@ -1,0 +1,12 @@
+# Windows & OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE & temporary files
+.vs/
+.vscode/
+*.user
+*.suo
+*.log
+*.tmp
